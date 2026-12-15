@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact form for the university library student project.">
+  <title>University Library | Contact</title><link rel="stylesheet" href="style.css"><script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">UL</span><span>University Library<small>Knowledge for everyone</small></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a class="active" href="contact.html">Contact</a></nav>
+  </header>
+  <main>
+    <section class="page-hero compact"><p class="eyebrow">CONTACT</p><h1>We'd love to<br><span>hear from you.</span></h1><p>Send a message using the form below.</p></section>
+    <section class="section contact-layout">
+      <div class="contact-info"><p class="eyebrow">GET IN TOUCH</p><h2>Let's start a conversation.</h2><p class="section-copy">Use this form for questions or feedback about this website project.</p><div class="contact-detail"><span>⌖</span><div><strong>Address</strong><p>University campus — confirm official address</p></div></div><div class="contact-detail"><span>✉</span><div><strong>Email</strong><p>library@example.com (demo address)</p></div></div><div class="contact-detail"><span>☎</span><div><strong>Phone</strong><p>Official phone number to be added</p></div></div></div>
+      <form class="contact-form" id="contactForm">
+        <label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Your name" required>
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="name@example.com" required>
+        <label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="Message subject" required>
+        <label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+        <button class="button button-primary" type="submit">Send message</button><p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><span>© 2026 University Library — Student Web Design Project</span><a href="index.html">Back to home</a></footer>
+</body>
+</html>
